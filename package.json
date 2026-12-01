@@ -61,7 +61,7 @@
     "coveralls-next": "^6.0.1",
     "eslint": "^9.28.0",
     "eslint-plugin-chai-friendly": "^1.1.0",
-    "glob": "^11.0.2",
+    "glob": "^14.0.6",
     "globals": "^16.2.0",
     "markdownlint-cli": "^0.49.0",
     "mocha": "^11.6.0",
